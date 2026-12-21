@@ -1,0 +1,18 @@
+{
+  "name": "sunwin-json-api",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Sunwin live JSON API with formula-based Tài Xỉu prediction and separate histories.",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=22 <25"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js"
+  },
+  "dependencies": {
+    "@msgpack/msgpack": "3.1.3"
+  }
+}
